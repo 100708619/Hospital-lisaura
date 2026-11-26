@@ -1,0 +1,145 @@
+using System.Drawing;
+using System.Windows.Forms;
+
+namespace Hospital_lisaura;
+
+partial class FrmTriaje
+{
+    private System.ComponentModel.IContainer components = null!;
+    private GroupBox grpDatos = null!;
+    private Label lblInstrucciones = null!;
+    private Label lblPaciente = null!;
+    private Label lblNombreEscrito = null!;
+    private Label lblNivel = null!;
+    private Label lblMotivo = null!;
+    private Label lblPrioridades = null!;
+    private ComboBox cboPaciente = null!;
+    private TextBox txtNombrePaciente = null!;
+    private ComboBox cboColor = null!;
+    private TextBox txtMotivo = null!;
+    private Button btnRegistrar = null!;
+    private DataGridView dgvEmergencias = null!;
+    private ToolTip tipCampos = null!;
+
+    protected override void Dispose(bool disposing)
+    {
+        if (disposing) components?.Dispose();
+        base.Dispose(disposing);
+    }
+
+    private void InitializeComponent()
+    {
+        components = new System.ComponentModel.Container();
+        grpDatos = new GroupBox();
+        lblInstrucciones = new Label();
+        lblPaciente = new Label();
+        lblNombreEscrito = new Label();
+        lblNivel = new Label();
+        lblMotivo = new Label();
+        lblPrioridades = new Label();
+        cboPaciente = new ComboBox();
+        txtNombrePaciente = new TextBox();
+        cboColor = new ComboBox();
+        txtMotivo = new TextBox();
+        btnRegistrar = new Button();
+        dgvEmergencias = new DataGridView();
+        tipCampos = new ToolTip(components);
+        grpDatos.SuspendLayout();
+        ((System.ComponentModel.ISupportInitialize)dgvEmergencias).BeginInit();
+        SuspendLayout();
+        grpDatos.Controls.Add(lblInstrucciones);
+        grpDatos.Controls.Add(lblPaciente);
+        grpDatos.Controls.Add(lblNombreEscrito);
+        grpDatos.Controls.Add(lblNivel);
+        grpDatos.Controls.Add(lblMotivo);
+        grpDatos.Controls.Add(lblPrioridades);
+        grpDatos.Controls.Add(cboPaciente);
+        grpDatos.Controls.Add(txtNombrePaciente);
+        grpDatos.Controls.Add(cboColor);
+        grpDatos.Controls.Add(txtMotivo);
+        grpDatos.Controls.Add(btnRegistrar);
+        grpDatos.Dock = DockStyle.Top;
+        grpDatos.Height = 285;
+        grpDatos.Name = "grpDatos";
+        grpDatos.TabIndex = 0;
+        grpDatos.TabStop = false;
+        grpDatos.Text = "Datos de clasificación de emergencia";
+        lblInstrucciones.ForeColor = Color.FromArgb(80, 95, 105);
+        lblInstrucciones.Location = new Point(18, 25);
+        lblInstrucciones.Name = "lblInstrucciones";
+        lblInstrucciones.Size = new Size(790, 22);
+        lblInstrucciones.Text = "Escriba el nombre del paciente o selecciónelo de los registros existentes. Luego indique la prioridad y el motivo de atención.";
+        lblPaciente.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+        lblPaciente.ForeColor = Color.FromArgb(21, 78, 121);
+        lblPaciente.Location = new Point(18, 58);
+        lblPaciente.Name = "lblPaciente";
+        lblPaciente.Size = new Size(240, 20);
+        lblPaciente.Text = "Buscar paciente registrado";
+        lblNombreEscrito.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+        lblNombreEscrito.ForeColor = Color.FromArgb(21, 78, 121);
+        lblNombreEscrito.Location = new Point(270, 58);
+        lblNombreEscrito.Name = "lblNombreEscrito";
+        lblNombreEscrito.Size = new Size(240, 20);
+        lblNombreEscrito.Text = "Nombre del paciente (teclado)*";
+        lblNivel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+        lblNivel.ForeColor = Color.FromArgb(21, 78, 121);
+        lblNivel.Location = new Point(18, 125);
+        lblNivel.Name = "lblNivel";
+        lblNivel.Size = new Size(240, 20);
+        lblNivel.Text = "Nivel de prioridad / color*";
+        lblMotivo.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+        lblMotivo.ForeColor = Color.FromArgb(21, 78, 121);
+        lblMotivo.Location = new Point(270, 125);
+        lblMotivo.Name = "lblMotivo";
+        lblMotivo.Size = new Size(240, 20);
+        lblMotivo.Text = "Motivo y síntomas principales*";
+        lblPrioridades.ForeColor = Color.FromArgb(90, 90, 90);
+        lblPrioridades.Location = new Point(18, 195);
+        lblPrioridades.Name = "lblPrioridades";
+        lblPrioridades.Size = new Size(430, 45);
+        lblPrioridades.Text = "Rojo = Máxima urgencia   |   Naranja = Alta   |   Amarillo = Media\nVerde = Baja   |   Azul = Muy baja";
+        cboPaciente.DropDownStyle = ComboBoxStyle.DropDownList;
+        cboPaciente.Location = new Point(18, 82);
+        cboPaciente.Name = "cboPaciente";
+        cboPaciente.Size = new Size(225, 23);
+        txtNombrePaciente.Location = new Point(270, 82);
+        txtNombrePaciente.MaxLength = 150;
+        txtNombrePaciente.Name = "txtNombrePaciente";
+        txtNombrePaciente.Size = new Size(250, 23);
+        cboColor.DropDownStyle = ComboBoxStyle.DropDownList;
+        cboColor.Items.AddRange(new object[] { "Rojo", "Naranja", "Amarillo", "Verde", "Azul" });
+        cboColor.Location = new Point(18, 149);
+        cboColor.Name = "cboColor";
+        cboColor.Size = new Size(225, 23);
+        txtMotivo.Location = new Point(270, 149);
+        txtMotivo.MaxLength = 300;
+        txtMotivo.Name = "txtMotivo";
+        txtMotivo.Size = new Size(525, 23);
+        btnRegistrar.Location = new Point(610, 205);
+        btnRegistrar.Name = "btnRegistrar";
+        btnRegistrar.Size = new Size(145, 30);
+        btnRegistrar.Text = "Registrar triaje";
+        btnRegistrar.UseVisualStyleBackColor = true;
+        dgvEmergencias.Dock = DockStyle.Fill;
+        dgvEmergencias.Name = "dgvEmergencias";
+        dgvEmergencias.TabIndex = 1;
+        tipCampos.SetToolTip(cboPaciente, "Seleccione un paciente que ya esté registrado en el sistema.");
+        tipCampos.SetToolTip(txtNombrePaciente, "Escriba aquí el nombre completo del paciente. Este campo permite registrar personas que aún no están en el sistema.");
+        tipCampos.SetToolTip(cboColor, "Seleccione el nivel según la evaluación inicial del personal de triaje.");
+        tipCampos.SetToolTip(txtMotivo, "Ejemplo: dolor torácico, dificultad respiratoria, fiebre alta, herida o pérdida de conciencia.");
+        tipCampos.SetToolTip(btnRegistrar, "Guarda la clasificación y coloca la emergencia en la lista según su prioridad.");
+        AutoScaleDimensions = new SizeF(7F, 15F);
+        AutoScaleMode = AutoScaleMode.Font;
+        BackColor = Color.FromArgb(242, 246, 249);
+        ClientSize = new Size(850, 570);
+        Controls.Add(dgvEmergencias);
+        Controls.Add(grpDatos);
+        MinimumSize = new Size(780, 480);
+        Name = "FrmTriaje";
+        Padding = new Padding(12);
+        Text = "Triaje de Emergencias";
+        grpDatos.ResumeLayout(false);
+        ((System.ComponentModel.ISupportInitialize)dgvEmergencias).EndInit();
+        ResumeLayout(false);
+    }
+}
